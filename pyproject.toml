@@ -1,0 +1,19 @@
+[project]
+name = "multimodal"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=1.16.0",
+    "datasets>=5.2.0",
+    "diffusers[training]>=0.43.0",
+    "evaluate>=0.4.6",
+    "ftfy>=6.3.1",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "pre-commit>=4.7.0",
+    "pyarrow>=26.0.1",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "tqdm>=4.70.1",
+    "transformers>=5.25.1",
+]
